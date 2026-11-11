@@ -1,5 +1,7 @@
 #!/usr/bin/env bash
 
+# not to be confused with the .gitignore file, this is a script
+
 set -euo pipefail
 
 usage() {
